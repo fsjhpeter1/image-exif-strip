@@ -1,0 +1,20 @@
+{
+  "name": "image-exif-strip",
+  "version": "0.1.0",
+  "description": "Parse JPEG segments and strip EXIF/metadata segments without re-encoding.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "keywords": [
+    "jpeg",
+    "exif",
+    "privacy",
+    "metadata"
+  ]
+}
