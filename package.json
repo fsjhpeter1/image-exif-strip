@@ -1,7 +1,7 @@
 {
   "name": "image-exif-strip",
-  "version": "0.1.0",
-  "description": "Parse JPEG segments and strip EXIF/metadata segments without re-encoding.",
+  "version": "0.2.0",
+  "description": "Strip EXIF/metadata from JPEG and PNG without re-encoding, with removed-bytes reporting.",
   "type": "module",
   "main": "src/index.js",
   "exports": {
